@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "VQE-Molecular-energy"
+version = "0.0.1"
+description = "VQE with pennylane on small molecules"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+  "pennylane",
+  "h5py",
+  "requests",
+  "aiohttp",
+  "fsspec",
+  "matplotlib",
+  "ipykernel"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
