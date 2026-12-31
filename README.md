@@ -30,7 +30,7 @@ pip install -e .
 
 Open `src/h2.ipynb` in VS Code or Jupyter, choose the `.venv` kernel, and run the cells from top to bottom. The notebook must run from the `src` folder, because it loads the data from `datasets/`.
 
-All outputs are already saved in the notebook, so you can read the results without running it. A full run takes roughly 20 minutes. Most of that is section 5 (VQE with shots).
+All outputs are already saved in the notebook, so you can read the results without running it. Everything is preran and it is not necessary to run the notebook yourself. A full run takes roughly 20 minutes. Most of that is section 5 (VQE with shots).
 
 ## Input data
 
