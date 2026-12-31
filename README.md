@@ -14,7 +14,6 @@ This project uses the Variational Quantum Eigensolver (VQE) in PennyLane to comp
 | `src/h2.ipynb` | All code, results and explanations |
 | `src/datasets/qchem/` | Input data: H₂ Hamiltonians for 13 bond lengths |
 | `src/generate_figures.py` | Makes the orbital and HEA circuit figures for the report |
-| `src/energy_curve.png` | Output: the final energy curve |
 | `pyproject.toml` | Required packages |
 
 ## How to run
