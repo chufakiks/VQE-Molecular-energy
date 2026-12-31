@@ -1,6 +1,6 @@
 # VQE for the H₂ molecule
 
-Final project for QC803: Quantum Platforms and Programming, by lulit26.
+Final project for QC803: Quantum Platforms and Programming
 
 This project uses the Variational Quantum Eigensolver (VQE) in PennyLane to compute the ground state energy of H₂ (STO-3G basis) at 13 bond lengths, and to estimate the equilibrium bond length Rₑ. It compares two ansätze:
 
